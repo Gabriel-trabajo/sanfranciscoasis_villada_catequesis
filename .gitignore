@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+scripts/_inspect_out.txt
+scripts/_mobile
+.vite
+
+# Datos en texto claro — solo se sube la versión cifrada (public/data/*.enc.json)
+src/data/catequesis_data.json
+src/data/reposicion_data.json
+Archivos_excel/
